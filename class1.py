@@ -21,7 +21,7 @@ def divide(x, y):
         return x / y
 
 def show_intro():
-    # i didnt change the print like u said
+    
     print("IF YOU READ THIS YOU LASY ")
 
 def calculator():
